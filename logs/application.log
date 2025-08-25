@@ -1,0 +1,86 @@
+2025-08-25 13:57:05.416 [com.example.logging.LoggingDemoApp.main()] INFO  com.example.logging.LoggingDemoApp - ========== Java Logging Demo Application Started ==========
+2025-08-25 13:57:05.417 [com.example.logging.LoggingDemoApp.main()] INFO  com.example.logging.LoggingDemoApp - Starting logging level demonstration
+2025-08-25 13:57:05.418 [com.example.logging.LoggingDemoApp.main()] DEBUG com.example.logging.LoggingDemoApp - This is a DEBUG message - debugging information
+2025-08-25 13:57:05.418 [com.example.logging.LoggingDemoApp.main()] INFO  com.example.logging.LoggingDemoApp - This is an INFO message - general application flow
+2025-08-25 13:57:05.418 [com.example.logging.LoggingDemoApp.main()] WARN  com.example.logging.LoggingDemoApp - This is a WARN message - something unexpected happened
+2025-08-25 13:57:05.418 [com.example.logging.LoggingDemoApp.main()] ERROR com.example.logging.LoggingDemoApp - This is an ERROR message - something went wrong
+2025-08-25 13:57:05.418 [com.example.logging.LoggingDemoApp.main()] INFO  com.example.logging.LoggingDemoApp - Logging level demonstration completed
+2025-08-25 13:57:05.418 [com.example.logging.LoggingDemoApp.main()] INFO  com.example.logging.LoggingDemoApp - User operation started: userId=user123, operation=login
+2025-08-25 13:57:05.534 [com.example.logging.LoggingDemoApp.main()] INFO  com.example.logging.LoggingDemoApp - User operation in progress: userId=user123, operation=login, sessionId=session456, ipAddress=192.168.1.1
+2025-08-25 13:57:05.534 [com.example.logging.LoggingDemoApp.main()] INFO  com.example.logging.LoggingDemoApp - User operation completed successfully: userId=user123, operation=login, duration=116ms
+2025-08-25 13:57:05.534 [com.example.logging.LoggingDemoApp.main()] INFO  com.example.logging.LoggingDemoApp - Starting error handling demonstration
+2025-08-25 13:57:05.535 [com.example.logging.LoggingDemoApp.main()] DEBUG com.example.logging.LoggingDemoApp - Validating user account: userId=user123
+2025-08-25 13:57:05.535 [com.example.logging.LoggingDemoApp.main()] WARN  com.example.logging.LoggingDemoApp - Account validation failed: userId=user123, reason=insufficient_balance
+2025-08-25 13:57:05.536 [com.example.logging.LoggingDemoApp.main()] ERROR com.example.logging.LoggingDemoApp - Business logic error occurred: errorCode=INSUFFICIENT_BALANCE, message=User account has insufficient balance
+com.example.logging.BusinessException: User account has insufficient balance
+	at com.example.logging.LoggingDemoApp.simulateBusinessLogicError(LoggingDemoApp.java:118)
+	at com.example.logging.LoggingDemoApp.demonstrateErrorHandling(LoggingDemoApp.java:96)
+	at com.example.logging.LoggingDemoApp.main(LoggingDemoApp.java:24)
+	at org.codehaus.mojo.exec.ExecJavaMojo$1.run(ExecJavaMojo.java:279)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2025-08-25 13:57:05.537 [com.example.logging.LoggingDemoApp.main()] DEBUG com.example.logging.LoggingDemoApp - Attempting to connect to external service
+2025-08-25 13:57:05.537 [com.example.logging.LoggingDemoApp.main()] ERROR com.example.logging.LoggingDemoApp - Unexpected system error occurred: Database connection failed
+java.lang.RuntimeException: Database connection failed
+	at com.example.logging.LoggingDemoApp.simulateSystemError(LoggingDemoApp.java:126)
+	at com.example.logging.LoggingDemoApp.demonstrateErrorHandling(LoggingDemoApp.java:103)
+	at com.example.logging.LoggingDemoApp.main(LoggingDemoApp.java:24)
+	at org.codehaus.mojo.exec.ExecJavaMojo$1.run(ExecJavaMojo.java:279)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2025-08-25 13:57:05.537 [com.example.logging.LoggingDemoApp.main()] INFO  com.example.logging.LoggingDemoApp - Error handling demonstration completed
+2025-08-25 13:57:05.537 [com.example.logging.LoggingDemoApp.main()] INFO  com.example.logging.LoggingDemoApp - ========== Java Logging Demo Application Finished ==========
+2025-08-25 14:29:46.544 [com.example.logging.LoggingDemoApp.main()] INFO  com.example.logging.LoggingDemoApp - ========== Java Logging Demo Application Started ==========
+2025-08-25 14:29:46.546 [com.example.logging.LoggingDemoApp.main()] INFO  com.example.logging.LoggingDemoApp - Starting logging level demonstration
+2025-08-25 14:29:46.547 [com.example.logging.LoggingDemoApp.main()] DEBUG com.example.logging.LoggingDemoApp - This is a DEBUG message - debugging information
+2025-08-25 14:29:46.547 [com.example.logging.LoggingDemoApp.main()] INFO  com.example.logging.LoggingDemoApp - This is an INFO message - general application flow
+2025-08-25 14:29:46.547 [com.example.logging.LoggingDemoApp.main()] WARN  com.example.logging.LoggingDemoApp - This is a WARN message - something unexpected happened
+2025-08-25 14:29:46.547 [com.example.logging.LoggingDemoApp.main()] ERROR com.example.logging.LoggingDemoApp - This is an ERROR message - something went wrong
+2025-08-25 14:29:46.547 [com.example.logging.LoggingDemoApp.main()] INFO  com.example.logging.LoggingDemoApp - Logging level demonstration completed
+2025-08-25 14:29:46.547 [com.example.logging.LoggingDemoApp.main()] INFO  com.example.logging.LoggingDemoApp - User operation started: userId=user123, operation=login
+2025-08-25 14:29:46.657 [com.example.logging.LoggingDemoApp.main()] INFO  com.example.logging.LoggingDemoApp - User operation in progress: userId=user123, operation=login, sessionId=session456, ipAddress=192.168.1.1
+2025-08-25 14:29:46.658 [com.example.logging.LoggingDemoApp.main()] INFO  com.example.logging.LoggingDemoApp - User operation completed successfully: userId=user123, operation=login, duration=111ms
+2025-08-25 14:29:46.658 [com.example.logging.LoggingDemoApp.main()] INFO  com.example.logging.LoggingDemoApp - Starting error handling demonstration
+2025-08-25 14:29:46.658 [com.example.logging.LoggingDemoApp.main()] DEBUG com.example.logging.LoggingDemoApp - Validating user account: userId=user123
+2025-08-25 14:29:46.658 [com.example.logging.LoggingDemoApp.main()] WARN  com.example.logging.LoggingDemoApp - Account validation failed: userId=user123, reason=insufficient_balance
+2025-08-25 14:29:46.661 [com.example.logging.LoggingDemoApp.main()] ERROR com.example.logging.LoggingDemoApp - Business logic error occurred: errorCode=INSUFFICIENT_BALANCE, message=User account has insufficient balance
+com.example.logging.BusinessException: User account has insufficient balance
+	at com.example.logging.LoggingDemoApp.simulateBusinessLogicError(LoggingDemoApp.java:118)
+	at com.example.logging.LoggingDemoApp.demonstrateErrorHandling(LoggingDemoApp.java:96)
+	at com.example.logging.LoggingDemoApp.main(LoggingDemoApp.java:24)
+	at org.codehaus.mojo.exec.ExecJavaMojo$1.run(ExecJavaMojo.java:279)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2025-08-25 14:29:46.661 [com.example.logging.LoggingDemoApp.main()] DEBUG com.example.logging.LoggingDemoApp - Attempting to connect to external service
+2025-08-25 14:29:46.661 [com.example.logging.LoggingDemoApp.main()] ERROR com.example.logging.LoggingDemoApp - Unexpected system error occurred: Database connection failed
+java.lang.RuntimeException: Database connection failed
+	at com.example.logging.LoggingDemoApp.simulateSystemError(LoggingDemoApp.java:126)
+	at com.example.logging.LoggingDemoApp.demonstrateErrorHandling(LoggingDemoApp.java:103)
+	at com.example.logging.LoggingDemoApp.main(LoggingDemoApp.java:24)
+	at org.codehaus.mojo.exec.ExecJavaMojo$1.run(ExecJavaMojo.java:279)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2025-08-25 14:29:46.661 [com.example.logging.LoggingDemoApp.main()] INFO  com.example.logging.LoggingDemoApp - Error handling demonstration completed
+2025-08-25 14:29:46.662 [com.example.logging.LoggingDemoApp.main()] INFO  com.example.logging.LoggingDemoApp - ========== Java Logging Demo Application Finished ==========
+2025-08-25 14:33:12.778 [main] INFO  com.example.logging.LoggingDemoApp - ========== Java Logging Demo Application Started ==========
+2025-08-25 14:33:12.781 [main] INFO  com.example.logging.LoggingDemoApp - Starting logging level demonstration
+2025-08-25 14:33:12.781 [main] DEBUG com.example.logging.LoggingDemoApp - This is a DEBUG message - debugging information
+2025-08-25 14:33:12.781 [main] INFO  com.example.logging.LoggingDemoApp - This is an INFO message - general application flow
+2025-08-25 14:33:12.781 [main] WARN  com.example.logging.LoggingDemoApp - This is a WARN message - something unexpected happened
+2025-08-25 14:33:12.781 [main] ERROR com.example.logging.LoggingDemoApp - This is an ERROR message - something went wrong
+2025-08-25 14:33:12.781 [main] INFO  com.example.logging.LoggingDemoApp - Logging level demonstration completed
+2025-08-25 14:33:12.781 [main] INFO  com.example.logging.LoggingDemoApp - User operation started: userId=user123, operation=login
+2025-08-25 14:33:12.888 [main] INFO  com.example.logging.LoggingDemoApp - User operation in progress: userId=user123, operation=login, sessionId=session456, ipAddress=192.168.1.1
+2025-08-25 14:33:12.888 [main] INFO  com.example.logging.LoggingDemoApp - User operation completed successfully: userId=user123, operation=login, duration=107ms
+2025-08-25 14:33:12.889 [main] INFO  com.example.logging.LoggingDemoApp - Starting error handling demonstration
+2025-08-25 14:33:12.889 [main] DEBUG com.example.logging.LoggingDemoApp - Validating user account: userId=user123
+2025-08-25 14:33:12.889 [main] WARN  com.example.logging.LoggingDemoApp - Account validation failed: userId=user123, reason=insufficient_balance
+2025-08-25 14:33:12.892 [main] ERROR com.example.logging.LoggingDemoApp - Business logic error occurred: errorCode=INSUFFICIENT_BALANCE, message=User account has insufficient balance
+com.example.logging.BusinessException: User account has insufficient balance
+	at com.example.logging.LoggingDemoApp.simulateBusinessLogicError(LoggingDemoApp.java:118)
+	at com.example.logging.LoggingDemoApp.demonstrateErrorHandling(LoggingDemoApp.java:96)
+	at com.example.logging.LoggingDemoApp.main(LoggingDemoApp.java:24)
+2025-08-25 14:33:12.892 [main] DEBUG com.example.logging.LoggingDemoApp - Attempting to connect to external service
+2025-08-25 14:33:12.893 [main] ERROR com.example.logging.LoggingDemoApp - Unexpected system error occurred: Database connection failed
+java.lang.RuntimeException: Database connection failed
+	at com.example.logging.LoggingDemoApp.simulateSystemError(LoggingDemoApp.java:126)
+	at com.example.logging.LoggingDemoApp.demonstrateErrorHandling(LoggingDemoApp.java:103)
+	at com.example.logging.LoggingDemoApp.main(LoggingDemoApp.java:24)
+2025-08-25 14:33:12.893 [main] INFO  com.example.logging.LoggingDemoApp - Error handling demonstration completed
+2025-08-25 14:33:12.893 [main] INFO  com.example.logging.LoggingDemoApp - ========== Java Logging Demo Application Finished ==========
